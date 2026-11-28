@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//e/springboot3+vue3/**)",
+      "Bash(ls -la vue3/src/components)",
+      "Bash(curl -s -m 5 -X POST 'http://localhost:8080/user/register' -H 'Content-Type: application/x-www-form-urlencoded' --data 'username=testuser123&password=testpass123' -w '\\\\nHTTP_STATUS:%{http_code}\\\\n')",
+      "Bash(curl -s -m 5 -X POST 'http://localhost:5173/api/user/register' -H 'Content-Type: application/x-www-form-urlencoded' --data 'username=testuser123&password=testpass123' -w '\\\\nHTTP_STATUS:%{http_code}\\\\n')",
+      "Bash(curl -s -m 5 -X POST 'http://127.0.0.1:8080/user/register' -H 'Content-Type: application/x-www-form-urlencoded' --data 'u=1&p=1' -w '\\\\nSTATUS:%{http_code}\\\\n')",
+      "Bash(curl -s -m 5 -X POST 'http://[::1]:8080/user/register' -H 'Content-Type: application/x-www-form-urlencoded' --data 'u=1&p=1' -w '\\\\nSTATUS:%{http_code}\\\\n')",
+      "Bash(curl -s -m 8 -X POST 'http://localhost:5173/api/user/register' -H 'Content-Type: application/x-www-form-urlencoded' --data 'username=testuser123&password=testpass123' -w '\\\\nSTATUS:%{http_code}\\\\n')",
+      "Bash(tasklist //FI \"PID eq 16216\")",
+      "Bash(tasklist //FI \"PID eq 11588\")",
+      "Bash(curl -v -m 8 -X POST 'http://localhost:5173/api/user/register' -H 'Content-Type: application/x-www-form-urlencoded' --data 'username=testuser123&password=testpass123')",
+      "Bash(curl -s -m 8 -X POST 'http://localhost:5173/api/user/register' -H 'Content-Type: application/x-www-form-urlencoded' --data 'username=testuser123&password=testpass123')",
+      "Bash(node -e \"const dns=require\\('dns'\\); dns.lookup\\('localhost',{all:true},\\(e,a\\)=>console.log\\(JSON.stringify\\(a\\)\\)\\)\")",
+      "Read(//c/Windows/System32/drivers/etc/**)",
+      "Bash(ping -n 1 localhost)",
+      "Bash(node -e ' *)",
+      "Bash(powershell.exe -NoProfile -Command \"Get-CimInstance Win32_Process -Filter 'ProcessId=11588' | Select-Object -ExpandProperty CommandLine\")",
+      "Bash(powershell.exe -NoProfile -Command \"Get-CimInstance Win32_Process -Filter 'ProcessId=16216' | Select-Object -ExpandProperty CommandLine\")",
+      "Bash(powershell.exe -NoProfile -Command \"Get-Process -Id 11588 | Select-Object ProcessName,Id,StartTime | Format-List\")",
+      "Bash(powershell.exe -NoProfile -Command \"\\(Get-Item 'E:\\\\springboot3+vue3\\\\vue3\\\\vite.config.js'\\).LastWriteTime\")",
+      "Bash(netstat -ano)",
+      "Bash(curl -s -m 6 -X POST 'http://localhost:5173/api/user/register' -H 'Content-Type: application/x-www-form-urlencoded' --data 'username=xx112233&password=xx112233' -w '\\\\nSTATUS:%{http_code}\\\\n')",
+      "Bash(curl -s -m 6 -X POST 'http://localhost:8080/user/register' -H 'Content-Type: application/x-www-form-urlencoded' --data 'username=xx112233&password=xx112233' -w '\\\\nSTATUS:%{http_code}\\\\n')"
+    ]
+  }
+}

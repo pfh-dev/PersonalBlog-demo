@@ -1,0 +1,28 @@
+# ---------- 依赖与构建产物 ----------
+node_modules/
+dist/
+target/
+*.class
+upload/
+
+# ---------- IDE ----------
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# ---------- 系统与临时文件 ----------
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# ---------- 本机工具产生的临时目录 ----------
+.dsh-work/
+.dsh-acl-report/
+.mvn/wrapper/maven-wrapper.jar
+
+# ---------- 注意 ----------
+# 不要忽略 docs/（报告与图表是作业交付物）
+# 不要忽略 sql/（建库建表脚本）
